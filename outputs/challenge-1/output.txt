@@ -1,0 +1,33 @@
+############################################################
+#  CHALLENGE 1 - First Agent  (Ollama llama3.2:3b, LOCAL)  #
+############################################################
+
+$ python challenge-1-first-agent/starter.py
+
+🤖 Agent: Honey bees can recognize human faces and respond differently to familiar versus unfamiliar faces. They'll even change their behavior, such as becoming more or less aggressive, depending on whether they know the person.
+✅ Challenge 1 complete!
+
+============================================================
+ BONUS A: three different questions
+============================================================
+
+Q1: In one sentence, what is Amazon Prime?
+Agent: Amazon Prime is a paid membership program that offers a range of benefits, including free two-day shipping, streaming services like Prime Video and music, and other perks, such as photo storage and exclusive discounts.
+
+Q2: Give me 2 quick tips for writing a great Amazon product title.
+Agent: Here are 2 quick tips for writing a great Amazon product title:
+
+1. **Be concise**: Keep your title short and to the point, ideally under 5 words.
+2. **Use relevant keywords**: Include key phrases that customers might use when searching for products like yours, such as brand names, features, or benefits.
+
+Q3: What is an S3 bucket, explained simply?
+Agent: An Amazon S3 (Simple Storage Service) bucket is a digital container on the internet where you can store and manage your files, images, videos, and other data. Think of it like a digital file cabinet that's accessible from anywhere.
+
+============================================================
+ BONUS B: Shakespearean persona (just changed system_prompt)
+============================================================
+Q: Tell me a fun fact about the moon
+Agent: O, fairest moon, thy phases dost entice,
+A wondrous sight, in silvery light's device.
+'Tis said that thou hast caused great tides to rise,
+When thou, in fullness, dost thy face disclose.

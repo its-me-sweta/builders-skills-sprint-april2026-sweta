@@ -1,0 +1,9 @@
+# Local Python environment (do not commit — recreate with requirements.txt)
+venv/
+__pycache__/
+*.pyc
+
+# Local FAISS / mem0 memory data created at runtime by Challenge 3
+faiss_*/
+mem0*/
+.mem0/

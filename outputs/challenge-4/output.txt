@@ -1,0 +1,45 @@
+############################################################
+#  CHALLENGE 4 - Full Agent (Tools + Memory + Streaming)   #
+#  Model: Amazon Nova Pro via Bedrock                      #
+############################################################
+
+$ python challenge-4-full-agent/starter.py
+   (typed) Remember my name is Arjun and I'm from Bangalore
+   (typed) What's the weather in my city?
+   (typed) How old is someone born on 1998-07-22? Also what's 144 * 12?
+   (typed) A pair of shoes costs 2500, what's the price at 30% off?
+   (typed) What's my name?
+   (typed) quit
+
+🤖 Full Agent Ready! Type 'quit' to exit.
+Try: 'What's the weather in Delhi and how old is someone born 2000-01-01?'
+Try: 'Remember my name is [name]' then 'What's my name?'
+
+You: 
+Agent: <thinking> I need to store the user's name and city using the mem0_memory tool. </thinking>
+
+🔧 Using tool: mem0_memory
+✅ Stored! Welcome, Arjun from Bangalore! 🛒😄 How can I assist you today?
+You: 
+Agent: <thinking> I need to retrieve the user's city from the memory and then use the weather tool to get the current weather. </thinking> 
+🔧 Using tool: mem0_memory
+
+🔧 Using tool: weather
+The current weather in Bangalore is partly cloudy with a temperature of 32°C, feeling like 33°C. 🌤️🌡️
+You: 
+Agent: <thinking> I need to calculate the age using the age_calculator tool and perform the multiplication using the calculator tool. </thinking> 
+🔧 Using tool: age_calculator
+
+🔧 Using tool: calculator
+Someone born on 1998-07-22 is 27 years old. 🎉 And 144 multiplied by 12 equals 1728. 🧮
+You: 
+Agent: <thinking> I need to calculate the final price after a 30% discount using the discount_calculator tool. </thinking> 
+🔧 Using tool: discount_calculator
+The price of the shoes after a 30% discount is ₹1750.00. You save ₹750.00! 🛍️💰
+You: 
+Agent: <thinking> I need to retrieve the user's name from the memory. </thinking> 
+🔧 Using tool: mem0_memory
+Your name is Arjun! 😄
+You: Bye! 👋
+
+✅ Challenge 4 complete! 🏆

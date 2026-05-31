@@ -1,0 +1,26 @@
+# Builders Skill Sprint — April 2026 (Strands Agents)
+# Python 3.10+ required (this folder was built/tested on Python 3.12).
+
+# Core SDK + Ollama provider (Challenge 1) + built-in tools (Challenges 2 & 3)
+strands-agents
+strands-agents[ollama]
+strands-agents-tools
+
+# Challenge 3 — persistent memory with a local FAISS vector store
+faiss-cpu
+# IMPORTANT: pin mem0ai < 1.0.0. strands-agents-tools 0.7.0 requires
+# mem0ai<1.0.0,>=0.1.99; the latest 2.x changed the API (user_id must go in
+# filters=) and is incompatible. A bare `pip install mem0ai` pulls 2.x and breaks.
+"mem0ai>=0.1.99,<1.0.0"
+opensearch-py   # imported by strands_tools.mem0_memory at load time (even when using FAISS)
+
+# Challenge 2 — the weather tool uses only the standard library (urllib),
+# so no extra HTTP client is required.
+
+# Challenge 5 — MCP support. The `mcp` package ships as a dependency of
+# strands-agents, so no extra pip install is needed. NOTE: Challenge 5 launches
+# the official AWS Pricing MCP server via `uvx`:
+#   uvx awslabs.aws-pricing-mcp-server@latest
+# So it requires `uvx` (from the `uv` tool) on PATH — uvx downloads the server on
+# first run. The AWS credentials used must have `pricing:*` access (Pricing API
+# is in us-east-1).

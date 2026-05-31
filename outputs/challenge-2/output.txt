@@ -1,0 +1,20 @@
+############################################################
+#  CHALLENGE 2 - Tools  (Amazon Nova Pro via Bedrock)      #
+############################################################
+
+$ python challenge-2-tools/starter.py
+
+🧮 Math test:
+<thinking> To solve the multiplication problem 128 * 64, I will use the calculator tool with the 'evaluate' mode. </thinking>
+
+Tool #1: calculator
+The result of 128 * 64 is 8192.
+🌤️ Weather test:
+<thinking> To get the current weather in Mumbai, I will use the weather tool. </thinking> 
+Tool #2: weather
+The current weather in Mumbai is sunny with a temperature of 31°C (feels like 38°C).
+🎂 Age test:
+<thinking> To calculate the age of someone born on 1995-11-30, I will use the age_calculator tool. </thinking> 
+Tool #3: age_calculator
+Someone born on 1995-11-30 is 30 years old.
+✅ Challenge 2 complete!

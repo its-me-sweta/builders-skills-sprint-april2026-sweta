@@ -1,0 +1,46 @@
+############################################################
+#  CHALLENGE 3 - Persistent Memory (Nova Pro + FAISS)      #
+############################################################
+
+=== RUN A: store a fact, then ask it back ===
+$ python challenge-3-memory/starter.py
+   (typed) You: Remember that my name is Sweta and I love filter coffee
+   (typed) You: What is my name and what drink do I like?
+   (typed) You: quit
+
+🧠 Memory Agent Ready!
+Try: 'Remember that my name is [your name] and I love [food]'
+Then: 'What's my name and what food do I like?'
+Type 'quit' to exit.
+
+You: Agent: <thinking> The user has shared their name and a preference. I should store this information using the mem0_memory tool. </thinking>
+
+Tool #1: mem0_memory
+✅ I'll remember that!
+You: Agent: <thinking> The user is asking for information they previously shared. I should retrieve this information using the mem0_memory tool. </thinking> 
+Tool #2: mem0_memory
+Your name is Sweta and you love filter coffee.
+You: Bye! 👋
+
+✅ Challenge 3 complete!
+
+=== RUN B: NEW process, recall ONLY (nothing stored this run) ===
+    Proves the memory persisted to the FAISS index on disk.
+$ python challenge-3-memory/starter.py
+   (typed) You: What is my name and what drink do I like?
+   (typed) You: quit
+
+🧠 Memory Agent Ready!
+Try: 'Remember that my name is [your name] and I love [food]'
+Then: 'What's my name and what food do I like?'
+Type 'quit' to exit.
+
+You: Agent: <thinking> The user is asking for information that they previously shared. I need to retrieve this information from the memory. </thinking>
+
+Tool #1: mem0_memory
+
+Tool #2: mem0_memory
+Your name is Sweta and you like filter coffee.
+You: Bye! 👋
+
+✅ Challenge 3 complete!
